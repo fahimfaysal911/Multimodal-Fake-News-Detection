@@ -34,7 +34,13 @@ Multimodal-Fake-News-Detection/
 │
 ├── Data/
 │   └── valid_dataset.csv
-│
+
+│── Figures/
+│   ├── Confusion Matrix.png
+│   ├── MSE,RMSE,MAE.png
+│   ├── R2.png
+│   └── R2.png
+
 └── README.md
 ```
 
