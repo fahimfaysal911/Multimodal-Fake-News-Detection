@@ -246,9 +246,9 @@ The research paper reports the following comparative results:
 | Model | Accuracy | ROC-AUC | Macro F1 | Weighted F1 |
 |---|---:|---:|---:|---:|
 | RoBERTa | 75.19% | 0.6089 | 0.4292 | 0.6455 |
-| BLIP | 98.98% | 0.5047 | Not reported in the comparative summary | 0.9847 |
+| BLIP | 98.98% | 0.5047 | 0.4974 | 0.9847 |
 | CLIP | 99.06% | 0.9732 | 0.7199 | 0.9906 |
-| FLAVA | 98.30% | 0.9488 | 0.6100 | Not reported in the comparative summary |
+| FLAVA | 98.30% | 0.9488 | 0.6100 | 0.9800 |
 
 These are the results reported in the manuscript, not a guarantee that the notebooks will reproduce the same values without the same data, paths, checkpoints, preprocessing, and evaluation configuration. The experiments may use different usable samples because the models have different input requirements.
 
@@ -279,11 +279,3 @@ The reported CLIP Fake-class precision, recall, and F1-score are each 0.4444. Th
 
 ---
 
-## Author
-
-**MD. Faysal Mahmud Fahim**  
-GitHub: https://github.com/fahimfaysal911
-
-For research context and the full methodology, please refer to the associated research paper:
-
-**A Comparative Analysis of Text and Vision-Language Models for Multimodal Fake News Detection**
